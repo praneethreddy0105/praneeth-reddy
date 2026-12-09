@@ -19,7 +19,7 @@ int main()
 }
 
 
-// this is only for 7marks.
+// this is only for  sub task 1,2 marks.
 
 
 #include <bits/stdc++.h>
@@ -51,4 +51,4 @@ int main()
 }
 
 
-// thisis only for 12 marks.
+// this is only for sub task 4 marks.
